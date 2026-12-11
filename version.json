@@ -1,11 +1,11 @@
 {
-  "release": "0.2.3",
+  "release": "0.2.4",
   "stage": "beta",
-  "build": 29,
-  "url": "https://github.com/dornmodeling/dorn-architect/releases/tag/v0.2.3",
+  "build": 30,
+  "url": "https://github.com/dornmodeling/dorn-architect/releases/tag/v0.2.4",
   "notes": "New features and fixes. See the in-app changelog.",
-  "dmg": "Dorn-Systems-Modeling-Environment-Beta-0.2.3.dmg",
-  "sha256": "8e281d7dbf317d38d075a9d61883f56c27aa88ab5dd73c74a716f7f3bdb80113",
-  "sig": "WEaSmPL63Y/eACwp/UmO06mfYHRapoCp+iGVu+4MwxTQ2b88qb4SfihNhua+4WM84z8FlpgqR+h0Q5uZXewHBw==",
-  "released": "2026-12-11T15:20:51.682Z"
+  "dmg": "Dorn-Systems-Modeling-Environment-Beta-0.2.4.dmg",
+  "sha256": "7bd0db85193b37df94fef9ca017fe7eb64132279b41d937990df4d55f1755950",
+  "sig": "RcoXAACvMKcU0I7iA7rWaeHWZ47SdSRTHmTRoXzZlIfpd+Vw4+IVDB4n7tdsftShP5BNKdWMDAiaojmGF/IcDA==",
+  "released": "2026-12-11T16:28:54.148Z"
 }
